@@ -4,6 +4,7 @@ export default defineConfig({
     test: {
         coverage: {
             exclude: [...coverageConfigDefaults.exclude, 'src/server.js'],
+            thresholds: { lines: 100 }
         },
     },
 });
